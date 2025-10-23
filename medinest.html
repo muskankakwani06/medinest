@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediNest</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .nav-buttons button {
+            background: #f8a5c2;
+            border: #fbc2eb;
+            padding: 10px 15px;
+            border-radius: 10px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px;
+        }
+        .content {
+            max-width: 50%;
+        }
+        .content h1 {
+            font-size: 36px;
+        }
+        .cta-button {
+            background: #f8a5c2;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .stat-box {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 120px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">🏥 MediNest</div>
+        <div class="nav-buttons">
+            <button>About</button>
+            <a href="medinest2.html"><button>Login</button></a>
+        </div>
+    </header>
+    <section class="container">
+        <div class="content">
+            <h1>The one-stop solution to all medical-related consultancy</h1>
+            <button class="cta-button">Try MediNest</button>
+        </div>
+        <div class="image">
+            <img src="doctor.png" alt="Doctor" width="250">
+        </div>
+    </section>
+    <section class="stats">
+        <div class="stat-box">
+            <h3>24/7</h3>
+            <p>Emergency Service</p>
+        </div>
+        <div class="stat-box">
+            <h3>5+</h3>
+            <p>Specialist Doctors</p>
+        </div>
+        <div class="stat-box">
+            <h3>99%</h3>
+            <p>Accuracy</p>
+        </div>
+    </section>
+</body>
+</html>
+

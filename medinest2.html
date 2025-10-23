@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - MediNest</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #34d3eb, #7bc9f8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            position: relative;
+        }
+        .login-container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 350px;
+        }
+        .login-container h2 {
+            margin-bottom: 20px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            font-weight: bold;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+        .login-btn {
+            background: #34d3eb;
+            border: none;
+            padding: 10px;
+            color: white;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .login-btn:hover {
+            background: #269bbf;
+        }
+        .google-login {
+            margin-top: 15px;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .google-login:hover {
+            background: #f5f5f5;
+        }
+        .signup-link {
+            margin-top: 15px;
+        }
+        .sos-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: red;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .video-popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .video-popup video {
+            width: 300px;
+        }
+        .close-btn {
+            display: block;
+            background: white;
+            color: black;
+            border: none;
+            padding: 5px 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Welcome Back!</h2>
+        <form>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+            <button class="login-btn">Sign In</button>
+        </form>
+        <button class="google-login">Continue with Google</button>
+        <p class="signup-link">Don't have an account? <a href="#">Sign Up</a></p>
+    </div>
+    
+    <button class="sos-button" onclick="showVideo()">SOS</button>
+    
+    <div class="video-popup" id="videoPopup">
+        <video controls>
+            <source src="demo_ringing.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <button class="close-btn" onclick="closeVideo()">Close</button>
+    </div>
+
+    <script>
+        function showVideo() {
+            document.getElementById("videoPopup").style.display = "block";
+        }
+        function closeVideo() {
+            document.getElementById("videoPopup").style.display = "none";
+        }
+    </script>
+</body>
+</html>
